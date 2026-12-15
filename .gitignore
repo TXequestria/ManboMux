@@ -1,0 +1,20 @@
+# SDCC build and debug outputs
+/build/
+*.adb
+*.cdb
+*.rel
+*.lst
+*.rst
+*.sym
+*.map
+*.mem
+*.lk
+*.ihx
+
+# Local transient files
+*.log
+*~
+.DS_Store
+Thumbs.db
+
+/.vscode/

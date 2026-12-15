@@ -1,0 +1,50 @@
+{
+  "name": "manbo-mux",
+  "board": "generic-8051",
+  "sources": [
+    "src",
+    "hal",
+    "init"
+  ],
+  "includes": [
+    "include",
+    "include/hal",
+    "include/hardware",
+    "include/init"
+  ],
+  "defines": [
+    "SIRIVISIONMUX"
+  ],
+  "libraries": [
+    "lib"
+  ],
+  "components": [
+    "components"
+  ],
+  "build": {
+    "output_dir": "build",
+    "output_name": "firmware",
+    "hooks": {},
+    "flags": [
+      "--model-large",
+      "--iram-size 256",
+      "--xram-size 49151",
+      "--code-size 65534",
+      "-Wl-bHOME=0x00000",
+      "-Wl-bBANK1=0x14000",
+      "-Wl-r"
+    ],
+    "src_flags": [
+      "--opt-code-size"
+    ]
+  },
+  "upload": {
+    "tool": "flashrom",
+    "args": [
+      "-p",
+      "ch341a_spi",
+      "-w",
+      "${outputBin}"
+    ]
+  }
+}

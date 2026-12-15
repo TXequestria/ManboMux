@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 542" width="1440" height="542" role="img" aria-labelledby="title desc">
+  <title id="title">ManboMux example wiring with one optical trunk</title>
+  <desc id="desc">Room devices use Sirivision ports 2 through 8. An optical network terminal uses Sirivision port 1. A single SFP+ fiber link between Sirivision port 9 and Xiaomi port 6 carries VLAN 114 for LAN and 514 for WAN. Router LAN connects to Xiaomi port 1 or 2, and router WAN to 3 or 4. Xiaomi port 5 is unused.</desc>
+  <defs>
+    <style>
+      text {font-family: "Arial", "Liberation Sans", sans-serif; fill: #122841}
+      .title {font-size: 34px; font-weight: bold; letter-spacing:-.65px}
+      .caption {font-size: 17px; font-weight: bold; letter-spacing:2px; fill:#4b6278}
+      .model {font-size: 20px; fill:#4b6278}
+      .device {font-size: 27px; font-weight: bold}
+      .access {font-size: 22px; font-weight: bold}
+      .note {font-size:20px; fill:#42596f}
+      .light {fill:#fff}
+      .lan {fill:#006758}
+      .wan {fill:#924000}
+      .shell {fill:#fff; stroke:#bdcddc; stroke-width:2}
+      .wire {fill:none; stroke-width:6; stroke-linejoin:round; stroke-linecap:round}
+      .icon {fill:none; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round}
+      .jack {font-size:30px; font-weight:bold}
+    </style>
+  </defs>
+  <rect width="1440" height="542" fill="#f4f8fc" rx="16"/>
+  <text x="38" y="57" class="title">One fiber, two Layer 2 networks</text>
+  <text x="1402" y="54" class="caption" text-anchor="end">MANBOMUX  /  EXAMPLE WIRING</text>
+  <path d="M38 84H1402M38 461H1402" stroke="#cbd9e5" stroke-width="2"/>
+  <g text-anchor="middle">
+    <rect x="274" y="115" width="313" height="317" rx="19" class="shell"/>
+    <text x="430" y="155" class="device">Sirivision</text>
+    <text x="430" y="183" class="model">SR-S25G2109F</text>
+    <rect x="853" y="115" width="313" height="317" rx="19" class="shell"/>
+    <text x="1009" y="155" class="device">Xiaomi</text>
+    <text x="1009" y="183" class="model">SW-106T-A</text>
+    <text x="720" y="212" class="caption">ONE SFP+ TRUNK</text>
+    <rect x="552" y="238" width="336" height="132" rx="28" fill="#dae6f1" stroke="#bbccdb" stroke-width="2"/>
+    <path d="M215 246H417 Q441 246 456 258L469 268H971L984 258 Q999 246 1023 246H1236" stroke="#00836f" class="wire"/>
+    <path d="M215 362H417 Q441 362 456 350L469 340H971L984 350 Q999 362 1023 362H1236" stroke="#bb560e" class="wire"/>
+    <rect x="633" y="246" width="174" height="44" rx="22" fill="#006c5e"/>
+    <text x="720" y="276" class="light access">VLAN 114</text>
+    <rect x="633" y="318" width="174" height="44" rx="22" fill="#a54606"/>
+    <text x="720" y="348" class="light access">VLAN 514</text>
+    <text x="720" y="409" class="note">Both VLANs tagged</text>
+
+    <g fill="#142e48">
+      <rect x="478" y="228" width="98" height="152" rx="14"/>
+      <rect x="864" y="228" width="98" height="152" rx="14"/>
+    </g>
+    <g class="icon" stroke="#a6c4de">
+      <path d="M505 254h44v20h-44z M511 266h32 M891 254h44v20h-44z M897 266h32"/>
+    </g>
+    <text x="527" y="312" class="jack light">9</text>
+    <text x="913" y="312" class="jack light">6</text>
+    <text x="527" y="347" class="light" font-size="18">SFP+</text>
+    <text x="913" y="347" class="light" font-size="18">SFP+</text>
+
+    <g fill="#dcf5ed">
+      <rect x="289" y="213" width="142" height="66" rx="12"/>
+      <rect x="1009" y="213" width="142" height="66" rx="12"/>
+    </g>
+    <g fill="#ffead5">
+      <rect x="289" y="329" width="142" height="66" rx="12"/>
+      <rect x="1009" y="329" width="142" height="66" rx="12"/>
+    </g>
+    <text x="360" y="254" class="access lan">LAN  2–8</text>
+    <text x="360" y="370" class="access wan">WAN  1</text>
+    <text x="1080" y="254" class="access lan">LAN  1–2</text>
+    <text x="1080" y="370" class="access wan">WAN  3–4</text>
+
+    <text x="126" y="160" class="caption">ACCESS</text>
+    <rect x="34" y="198" width="188" height="96" rx="14" class="shell"/>
+    <g stroke="#006c5e" class="icon">
+      <rect x="106" y="212" width="44" height="26" rx="3"/>
+      <path d="M128 239v7M115 246h26"/>
+    </g>
+    <text x="128" y="278" class="access lan">LAN clients</text>
+    <rect x="34" y="314" width="188" height="96" rx="14" class="shell"/>
+    <g stroke="#a54606" class="icon">
+      <rect x="103" y="332" width="50" height="22" rx="4"/>
+      <path d="M111 344h2M120 344h2M134 344h10"/>
+    </g>
+    <text x="128" y="393" class="access wan">ISP modem</text>
+
+    <rect x="1218" y="115" width="188" height="317" rx="19" class="shell"/>
+    <text x="1312" y="156" class="device">Router</text>
+    <rect x="1233" y="213" width="158" height="66" rx="12" fill="#dcf5ed"/>
+    <rect x="1233" y="329" width="158" height="66" rx="12" fill="#ffead5"/>
+    <text x="1312" y="254" class="access lan">LAN port</text>
+    <text x="1312" y="370" class="access wan">WAN port</text>
+    <text x="1312" y="308" class="model">Firewall</text>
+  </g>
+  <g stroke="#fff" stroke-width="2">
+    <circle cx="222" cy="246" r="7" fill="#00836f"/><circle cx="222" cy="362" r="7" fill="#bb560e"/>
+    <circle cx="1218" cy="246" r="7" fill="#00836f"/><circle cx="1218" cy="362" r="7" fill="#bb560e"/>
+  </g>
+  <text x="38" y="508" class="note">Numbers refer to front-panel ports. Use one router cable per domain.</text>
+  <text x="1402" y="508" class="note" text-anchor="end" font-weight="bold">Xiaomi port 5 stays disabled.</text>
+</svg>
